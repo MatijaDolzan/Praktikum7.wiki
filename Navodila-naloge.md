@@ -1,4 +1,4 @@
-_** A - Zbiranje privolitev po GDPR**_
+_**# A - Zbiranje privolitev po GDPR**_
 
 Po novi Splošni uredbi o varstvu podatkov morajo upravljavci osebnih podatkov (tisti, ki zbirajo in
 obdelujejo podatke) posameznika seznaniti o tem katere podatke zbirajo, kako dolgo, na kakšni
